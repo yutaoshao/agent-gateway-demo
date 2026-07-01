@@ -113,7 +113,8 @@ sequenceDiagram
 ## 安装
 
 ```bash
-cd /Users/yutaoshao/Project/vibecoding/agent-gateway-demo
+git clone git@github.com:yutaoshao/agent-gateway-demo.git
+cd agent-gateway-demo
 uv sync --extra dev
 cp .env.example .env
 ```
