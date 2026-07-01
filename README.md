@@ -1,17 +1,15 @@
 # Agent Gateway Demo
 
-An interview-ready OpenAI-compatible multi-model API gateway demo for Agent
-platform backend roles.
+An OpenAI-compatible multi-model API gateway demo for Agent platform backends.
 
-The project focuses on the backend capabilities described in an AI Agent API
-gateway job description: unified protocol adaptation, provider routing,
-retry/fallback, rate limiting, response caching, cost accounting, health status,
-and lightweight Skills scheduling.
+The project focuses on core AI Agent API gateway capabilities: unified protocol
+adaptation, provider routing, retry/fallback, rate limiting, response caching,
+cost accounting, health status, and lightweight Skills scheduling.
 
 ## Why This Exists
 
 OpenBot is a larger personal AI Agent project. This standalone demo extracts the
-gateway concerns into a small service that is easier to review in an interview:
+gateway concerns into a small, reviewable service:
 
 - OpenAI-compatible `/v1/chat/completions`
 - Multi-provider abstraction
@@ -211,7 +209,7 @@ The gateway intentionally keeps each concern isolated:
 - `executor.py` composes the full request pipeline.
 
 This mirrors production gateway architecture while staying small enough to read
-quickly during an interview.
+quickly.
 
 ## Verification
 

@@ -1,15 +1,14 @@
 # Agent Gateway Demo
 
-一个面向 Agent 平台后端岗位的 OpenAI-compatible 多模型 API 网关 Demo。
+一个面向 Agent 平台后端的 OpenAI-compatible 多模型 API 网关 Demo。
 
-这个项目聚焦 AI Agent API 网关岗位描述里的后端能力：统一协议适配、Provider
-路由、Retry/Fallback、限流、响应缓存、成本统计、健康状态，以及轻量级 Skills
-调度。
+这个项目聚焦 AI Agent API 网关的核心后端能力：统一协议适配、Provider 路由、
+Retry/Fallback、限流、响应缓存、成本统计、健康状态，以及轻量级 Skills 调度。
 
 ## 为什么做这个项目
 
 OpenBot 是一个更完整的个人 AI Agent 项目。这个独立 Demo 把其中的网关能力抽出来，
-做成一个更适合面试展示和代码审阅的小型服务：
+做成一个更容易审阅和运行的小型服务：
 
 - OpenAI-compatible `/v1/chat/completions`
 - 多 Provider 抽象
@@ -212,7 +211,7 @@ curl http://127.0.0.1:8000/v1/skills/calculator/invoke \
 - `cost.py` 负责 usage 和成本统计。
 - `executor.py` 组合完整请求链路。
 
-这种结构接近生产网关的职责拆分，同时保持项目足够小，方便面试时快速阅读和讲解。
+这种结构接近生产网关的职责拆分，同时保持项目足够小，方便快速阅读和理解。
 
 ## 验证
 
